@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Airflow
+airflow.cfg
+airflow.db
+
+# Streamlit
+.streamlit/
+
+# Large data files (except our Parquet files for demo)
+# !data/*.parquet
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large data files (handled by LFS)
+# !parquet_data/*.parquet
+
+# Local database files
+*.db
+*.sqlite3
+
+# Environment files
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
