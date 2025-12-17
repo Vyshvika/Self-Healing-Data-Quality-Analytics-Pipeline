@@ -1,3 +1,6 @@
+parquet_data/
+*.parquet
+
 # Python
 __pycache__/
 *.pyc
