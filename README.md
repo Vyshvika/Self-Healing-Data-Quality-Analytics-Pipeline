@@ -1,4 +1,5 @@
-#  MassMutual Data Engineering Case Study: Enterprise Data Pipeline & Analytics Platform
+#  MassMutual Data Engineering Case Study: Self-Healing Data Quality & Analytics Pipeline for Financial and Insurance Data 
+
 
 > **From Raw Data to Boardroom Insights** - A production-grade data pipeline processing 1.25M+ insurance records with automated ETL, self-healing data validation, and real-time business intelligence dashboard.
 
